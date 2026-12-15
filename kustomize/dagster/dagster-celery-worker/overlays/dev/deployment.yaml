@@ -1,9 +1,9 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: dagster-code-server
+  name: dagster-celery-worker
 spec:
-  replicas: 3
+  replicas: 10
   template:
     spec:
       containers:

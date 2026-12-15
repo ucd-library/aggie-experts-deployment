@@ -73,7 +73,7 @@ This may take several minutes on first run.
 ./cmds/up.sh local-dev
 ```
 
-Starts all services with 2 Dagster Celery workers. Once running:
+Starts all services with 3 Dagster Celery workers (1 task each). Once running:
 
 | Service | URL |
 |---|---|

@@ -2,7 +2,7 @@
 
 PROJECT_NAME=aggie-experts
 SERVICE_GROUP=$1
-WORKER_COUNT=3
+WORKER_COUNT=10
 ALLOWED_SERVICE_GROUPS=("webapp" "anduin" "all")
 WEBAPP_SERVICES=("webapp-gateway" "spa" "api")
 ANDUIN_SERVICES=("dagster-daemon" "dagster-celery-worker" "dagster-ui" "anduin-gateway" "caskfs-ui" "superset")

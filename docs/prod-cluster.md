@@ -54,7 +54,7 @@ sudo systemctl enable /opt/aggie-experts-deployment/compose/prod/systemd/aggie-e
 sudo service aggie-experts start
 ```
 
-The systemd unit starts the stack with 3 Dagster Celery workers and restarts it automatically on server reboot.
+The systemd unit starts the stack with 10 Dagster Celery workers (1 task each) and restarts it automatically on server reboot.
 
 ### 7. Initialize databases (first run only)
 

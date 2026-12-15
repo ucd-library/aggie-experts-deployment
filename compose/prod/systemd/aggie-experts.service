@@ -5,7 +5,7 @@ After=network.target docker.service
 [Service]
 Type=simple
 WorkingDirectory=/opt/aggie-experts-deployment/compose/prod/systemd
-ExecStart=/usr/local/bin/docker compose -f /opt/aggie-experts-deployment/compose/prod/compose.yaml -p aggie-experts --scale dagster-celery-worker=3 up
+ExecStart=/usr/local/bin/docker compose -f /opt/aggie-experts-deployment/compose/prod/compose.yaml -p aggie-experts up --scale dagster-celery-worker=10
 ExecStop=/usr/local/bin/docker compose -f /opt/aggie-experts-deployment/compose/prod/compose.yaml -p aggie-experts down
 #Restart=always
 
