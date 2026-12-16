@@ -7,8 +7,10 @@
       "platform" : "microk8s",
       "namespace" : "aggie-experts-dev",
       "kubeconfig" : {
-        "secret" : "libk8s-ae-dev-deployer",
-        "context" : "aggie-experts-dev-deploy-context"
+        "roles" : {
+          "maintainer" : { "secret" : "kubeconfig-aggie-experts-dev-maintainer" },
+          "admin" : { "secret" : "kubeconfig-aggie-experts-dev-admin" }
+        }
       }
     }
   },
